@@ -1,3 +1,8 @@
+# /// script
+# requires-python = ">=3.8"
+# dependencies = []
+# license = "MIT"
+# ///
 import json
 from itertools import batched, pairwise
 from typing import Literal, TypedDict
