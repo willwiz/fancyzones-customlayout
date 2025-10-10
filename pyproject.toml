@@ -1,7 +1,10 @@
 [project]
 name = "fancyzones-customlayout"
 version = "0.1.0"
-description = "Add your description here"
+description = "Make a grid template for fancy zones. More control over size than built-in"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.8"
+classifiers = ["Programming Language :: Python :: 3"]
 dependencies = []
+license = "MIT"
+license-files = ["LICENSE"]
